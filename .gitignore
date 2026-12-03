@@ -1,0 +1,11 @@
+# Backend
+backend/.venv/
+backend/.cache/
+__pycache__/
+*.pyc
+
+# Frontend
+web/node_modules/
+web/dist/
+web/.vite/
+/.idea/
